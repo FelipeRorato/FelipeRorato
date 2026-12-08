@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,100:B30000&height=220&section=header&text=Felipe%20Rorato%20Costa&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Engenharia%20de%20Software%20%C2%B7%20FIAP&descAlignY=58&descSize=20" alt="Felipe Rorato" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=FF4D4D&center=true&vCenter=true&width=700&height=40&lines=Estudante+de+Engenharia+de+Software+na+FIAP;Construo+sites+e+apps+web+para+clientes+reais;Buscando+meu+primeiro+est%C3%A1gio+em+desenvolvimento" alt="Estudante de Engenharia de Software na FIAP" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=FF4D4D&center=true&vCenter=true&width=700&height=40&lines=Estudante+de+Engenharia+de+Software+na+FIAP;Buscando+meu+primeiro+est%C3%A1gio+em+desenvolvimento" alt="Estudante de Engenharia de Software na FIAP" /> <br/>
 
 <br/>
 
